@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['sauvegarder_0',['Sauvegarder',['../class_ping___pong_1_1_services_1_1_joueur_service.html#a1fff5d11d5e67115ad8ca6cec7b1d254',1,'Ping_Pong.Services.JoueurService.Sauvegarder()'],['../class_ping___pong_1_1_services_1_1_partie_service.html#a69a4d279de4ee9db7554a616f08bdd46',1,'Ping_Pong.Services.PartieService.Sauvegarder()']]],
+  ['supprimer_1',['Supprimer',['../class_ping___pong_1_1_repositories_1_1_data_memoire.html#a0b2aca669ac4149c483137ca406ef355',1,'Ping_Pong.Repositories.DataMemoire.Supprimer()'],['../class_ping___pong_1_1_repositories_1_1_data_mysql.html#ad76ca891c998615c355f9ac6c2cdca8f',1,'Ping_Pong.Repositories.DataMysql.Supprimer()'],['../interface_ping___pong_1_1_repositories_1_1_i_data.html#a5087a60cb5861ba96fb1a7ccf2c5c239',1,'Ping_Pong.Repositories.IData.Supprimer()'],['../class_ping___pong_1_1_services_1_1_joueur_service.html#ae9396e355fde000df3fb127ec194f402',1,'Ping_Pong.Services.JoueurService.Supprimer()'],['../class_ping___pong_1_1_services_1_1_partie_service.html#af8027ab834b35b2d4ebf088aebf41fa7',1,'Ping_Pong.Services.PartieService.Supprimer()']]]
+];

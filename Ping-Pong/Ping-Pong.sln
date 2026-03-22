@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ping-Pong", "Ping-Pong\Ping-Pong.csproj", "{CDADB290-2142-4DD1-8360-05B178948B6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ping-Pong.Tests", "Ping-Pong.Tests\Ping-Pong.Tests.csproj", "{ACB7121F-5F7E-44A6-9B4D-8EB23B0FD476}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CDADB290-2142-4DD1-8360-05B178948B6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDADB290-2142-4DD1-8360-05B178948B6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDADB290-2142-4DD1-8360-05B178948B6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDADB290-2142-4DD1-8360-05B178948B6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACB7121F-5F7E-44A6-9B4D-8EB23B0FD476}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACB7121F-5F7E-44A6-9B4D-8EB23B0FD476}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACB7121F-5F7E-44A6-9B4D-8EB23B0FD476}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACB7121F-5F7E-44A6-9B4D-8EB23B0FD476}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5CB344B3-B065-4C0D-83E7-BD89236329A3}
+	EndGlobalSection
+EndGlobal
